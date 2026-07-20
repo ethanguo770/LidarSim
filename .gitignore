@@ -1,0 +1,41 @@
+# Unreal Engine generated output
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+
+# BuildPlugin temporary or packaged output
+/HostProject/
+/Package/
+/Packages/
+/Dist/
+
+# IDE-generated files
+/.vs/
+/.idea/
+/.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.code-workspace
+
+# User-specific files
+*.user
+*.userprefs
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

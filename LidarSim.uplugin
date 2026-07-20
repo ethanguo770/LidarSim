@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "LidarSim",
+  "Description": "A standalone CPU line-trace LiDAR actor with Blueprint and C++ APIs.",
+  "Category": "Sensors",
+  "CreatedBy": "ethan",
+  "EngineVersion": "5.5.0",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "LidarSim",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
